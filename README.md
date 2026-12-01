@@ -1,4 +1,4 @@
-# ResearchLens 🔬
+# ResearchLens 
 AI-assisted scientific literature intelligence — a Python/Streamlit MVP.
 
 ## What it does
@@ -14,28 +14,6 @@ AI-assisted scientific literature intelligence — a Python/Streamlit MVP.
 ## Stack
 Python, Streamlit, PyMuPDF, Pandas, SQLite, scikit-learn, Sentence Transformers, FAISS (optional acceleration), OpenAI API (optional), Plotly.
 
-## Quick start (Windows)
-1. Install Python 3.10+ and Git.
-2. Download/clone this repository.
-3. Open a terminal in the project folder:
-   ```powershell
-   python -m venv .venv
-   .venv\Scripts\activate
-   pip install -r requirements.txt
-   ```
-4. Optional AI features: copy `.env.example` to `.env` and add your OpenAI API key.
-5. Run:
-   ```powershell
-   streamlit run app.py
-   ```
-
-## macOS/Linux
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 ## First use
 - Upload PDFs in the sidebar.
@@ -54,16 +32,3 @@ streamlit run app.py
 - The database is local (`researchlens.db`) and is excluded from Git.
 - This is a portfolio prototype, not a production research system.
 
-## Suggested evaluation
-Create a small question set from 5–10 papers. For each question, record the relevant paper/page and compare keyword, semantic, and hybrid retrieval using Precision@K and whether the top retrieved chunk is relevant. Include limitations and observations in your project report.
-
-## GitHub upload
-Create a new GitHub repository, then upload the project files or push from terminal:
-```bash
-git init
-git add .
-git commit -m "Initial ResearchLens prototype"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/ResearchLens.git
-git push -u origin main
-```
